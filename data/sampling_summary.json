@@ -1,0 +1,9 @@
+{
+  "window_start": "2025-06-04",
+  "window_end": "2026-12-04",
+  "universe_total_filings": 33465,
+  "target_sample_size": 250,
+  "ingested_filings": 250,
+  "failed_filings": 0,
+  "selection_method": "Time-stratified across 18 monthly buckets (seed=42, <=100 hits/bucket via SEC EFTS)."
+}

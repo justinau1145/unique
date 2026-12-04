@@ -1,0 +1,1 @@
+"""Wealth Graph simplified package."""

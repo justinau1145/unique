@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+UniqueAI_DS-WealthGraph_Case_Nov2026.pdf
+tests/
