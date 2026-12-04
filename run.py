@@ -1,5 +1,3 @@
-"""Single-command entrypoint for Parts 1-4 of the Form D case study."""
-
 from __future__ import annotations
 
 import logging

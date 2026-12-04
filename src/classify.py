@@ -1,5 +1,3 @@
-"""Part 3: 4-category issuer classifier and 50-record precision/recall evaluation."""
-
 from __future__ import annotations
 
 import csv

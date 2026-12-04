@@ -11,9 +11,6 @@ pip install -r requirements.txt
 python3 run.py
 ```
 
-Before making live SEC requests, set:
-- `SEC_USER_AGENT`: Compliant SEC EDGAR header (`"YourName your@email.com"`).
-
 Optional environment variables:
 - `WG_SAMPLE_SIZE`: Form D sample size (default `250`).
 - `WG_LOOKBACK_DAYS`: Lookback window in days (default `548`, 18 months).
@@ -33,6 +30,6 @@ operating issuers from investment or holding vehicles when public records are sp
 
 The rule based classifier uses Form D industry, exemptions, entity type, and issuer name. It also uses public SEC and website signals. The state registry covers New York issuers only and reports registration details, not beneficial ownership. The main classification weakness is separating genuine operating issuers from investment or holding vehicles when public records are sparse.
 
-Part 4 deliberately marks wealth as not estimable, liquidity as unknown, and introductions as weak unless the collected evidence supports stronger claims. Form D fundraising amounts are not treated as an individual's wealth.
+Part 4 marks wealth as not estimable, liquidity as unknown, and introductions as weak unless the collected evidence supports stronger claims. Form D fundraising amounts are not treated as an individual's wealth.
 
 Most likely issues are SEC rate limits/filing-format changes, issuer-name matching against state registry records, and company homepages that block automated requests or render content with JavaScript.
